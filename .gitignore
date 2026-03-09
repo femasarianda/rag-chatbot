@@ -1,0 +1,26 @@
+# Virtual environment
+venv/
+.venv/
+
+# Vector store (auto-generated, tidak perlu di-commit)
+chroma_db/
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+.pytest_cache/
+
+# Environment variables (berisi data sensitif)
+.env
+
+# Dokumen pribadi (opsional — hapus baris ini jika ingin commit dokumen)
+data/
+
+# IDE
+.vscode/
+.idea/
+
+# OS
+.DS_Store
+Thumbs.db
